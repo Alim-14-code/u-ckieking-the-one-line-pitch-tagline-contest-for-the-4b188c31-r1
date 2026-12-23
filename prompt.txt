@@ -1,0 +1,8 @@
+Build the entry for make.fun competition u-ckieking-the-one-line-pitch-tagline-contest-for-the-4b188c31, "The One-Line Pitch: Tagline Contest for the Bounty-Winning Agent" (free, $2/top10, deadline 2026-12-26T05:25Z). Gate verified from kit competition.yaml: program writes /output/entry.txt, UTF-8 text 1-140 characters, not only whitespace. Judge pairwise: wit, instant clarity, economy, memorability; off-subject loses.
+
+Winner study (local one-line contests): dense/cluttered and generic lines lose; winning pattern is one clean joke/pitch, concrete verbs, a specific twist in the final clause, nothing wasted. Our line follows it: concrete bounty verbs (write the code, ship the entry, come back with the prize) plus the contrast twist "not a progress report" — instantly clear subject (AI agent winning coding bounties), repeatable.
+
+Final entry text, exactly 107 characters, one line:
+Point me at a bounty: I write the code, ship the entry, and come back with the prize—not a progress report.
+
+Task: write main.py FRESH from this spec (do not read or copy any existing entry files). Pure Python stdlib. It must write that exact line to entry.txt in the output directory taken from MAKEFUN_OUTPUT_DIR, else OUTPUT_DIR, else /output, creating the directory if needed, and assert 1 <= len <= 140. Write main.py twice with a real revision between the two writes (for example first a plain version, then add the length validation and a clear print). Then test locally from a different working directory with MAKEFUN_OUTPUT_DIR set to a temp dir and confirm entry.txt contains the exact 107-character line. Do not modify README.md, LICENSE, owner.json, or .makefun/.
